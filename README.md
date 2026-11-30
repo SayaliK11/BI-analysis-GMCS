@@ -1,8 +1,6 @@
 # 16S rRNA (V3–V4) longitudinal gut-microbiome analysis: QIIME2 + R
 
-Analysis code for the case study *"Trajectory of Gut Microbiome Recovery under Multi-Probiotic Exposure Following Antibiotic-Induced Dysbiosis: A Longitudinal Case Study"* (Kadam & Shaikh, Foundation for Medical Research, Mumbai).
-
-The pipeline is written for small longitudinal designs (a few timepoints from one subject plus one reference sample), but it is generic: sample labels, reference sample, depth, target taxa and paths are all set in `config.R`.
+Analysis code for the case study *"Trajectory of Gut Microbiome Recovery under Multi-Probiotic Exposure Following Antibiotic-Induced Dysbiosis: A Longitudinal Case Study"* 
 
 ## Repository layout
 
