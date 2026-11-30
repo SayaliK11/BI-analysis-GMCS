@@ -1,7 +1,0 @@
-sample-id	batch	sample_type	sample_group	collection_date	DaysSinceExperimentStart
-#q2:types	categorical	categorical	categorical	categorical	numeric
-GM-00004_S20	B1	Pre probiotic	P0	14-12-23	0
-GM-00005_S21	B1	Post probiotic	P1	27-12-23	13
-GM-00192_S36	B2	Post probiotic	P2	31-01-24	48
-GM-00194_S38	B2	Post probiotic	P3	13-02-24	61
-GM-00193_S37	B2	Age match control	HR	01-02-24	49
