@@ -1,0 +1,9 @@
+raw_fastq/*.fastq.gz
+reference/*.qza
+qiime2/
+results/
+*.qza
+*.qzv
+.Rhistory
+.RData
+Rplots.pdf
