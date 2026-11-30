@@ -15,12 +15,12 @@ set -euo pipefail
 
 # ---------------------------- USER SETTINGS ---------------------------------
 PROJECT_DIR="${PROJECT_DIR:-$PWD}"
-RAW_DIR="${RAW_DIR:-$PROJECT_DIR/raw_fastq}"       # files: <sample>_R1.fastq.gz, <sample>_R2.fastq.gz
-METADATA="${METADATA:-$PROJECT_DIR/metadata.tsv}"  # QIIME2 metadata (see metadata_template.tsv)
+RAW_DIR="${RAW_DIR:-$PROJECT_DIR/data/raw_fastq}" # files: <sample>_R1.fastq.gz, <sample>_R2.fastq.gz
+METADATA="${METADATA:-$PROJECT_DIR/data/metadata.tsv}" # QIIME2 metadata 
 WORK_DIR="${WORK_DIR:-$PROJECT_DIR/qiime2}"        # all QIIME2 artefacts and exports go here
 
 # Greengenes2 2024.09 reference files (download from the Greengenes2 release page)
-GG2_DIR="${GG2_DIR:-$PROJECT_DIR/reference}"
+GG2_DIR="${GG2_DIR:-$PROJECT_DIR/data/reference}"
 GG2_BACKBONE="${GG2_BACKBONE:-$GG2_DIR/2024.09.backbone.full-length.fna.qza}"
 GG2_TAXONOMY="${GG2_TAXONOMY:-$GG2_DIR/2024.09.taxonomy.asv.nwk.qza}"
 GG2_TREE="${GG2_TREE:-$GG2_DIR/2024.09.phylogeny.id.nwk.qza}"
