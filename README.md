@@ -9,7 +9,7 @@ Analysis code for the case study *"Trajectory of Gut Microbiome Recovery under M
 | `01_qiime2_pipeline.sh` | Raw FASTQ → primer trimming → DADA2 → Greengenes2 closed-reference mapping → taxonomy/tree → exports (optional SILVA cross-check) |
 | `02_postqiime_analysis.R` | Read tracking, rarefaction, alpha/beta diversity, composition, NCBI-listed pathogen species, probiotic-type taxa, classifier cross-check |
 | `config.R` | All study-specific settings (paths, group labels, reference sample, target genera…) |
-| `metadata_template.tsv` | Example QIIME2 metadata |
+| `metadata.tsv` | QIIME2 metadata |
 | `data/` | Put `NCBI_pathogen_species.tsv` here (one column: `NCBI-Pathogen-Species`) |
 | `reference/` | Put the Greengenes2 2024.09 `.qza` files here (not tracked) |
 | `raw_fastq/` | Put `<sample>_R1.fastq.gz` / `<sample>_R2.fastq.gz` here (not tracked) |
