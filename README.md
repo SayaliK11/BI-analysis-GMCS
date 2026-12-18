@@ -31,12 +31,6 @@ https://ftp.microbio.me/greengenes_release/2024.09/ :
 * `2024.09.taxonomy.asv.nwk.qza` (taxonomy for mapped features)
 * `2024.09.phylogeny.id.nwk.qza` (phylogeny for UniFrac)
 
-## Requirements
-
-* QIIME2 amplicon distribution 2024.2 (with the `greengenes2`, `rescript`, `dada2`, `cutadapt`, `vsearch` plugins), `biom-format`
-* Greengenes2 **2024.09** files: `2024.09.backbone.full-length.fna.qza`, `2024.09.taxonomy.asv.nwk.qza`, `2024.09.phylogeny.id.nwk.qza`
-* R ≥ 4.5 with `tidyverse`, `vegan`, `phyloseq`, `ape`, `ggrepel`
-* `NCBI_pathogen_species.tsv`
 
 ## Usage
 
