@@ -36,7 +36,7 @@ https://ftp.microbio.me/greengenes_release/2024.09/ :
 * QIIME2 amplicon distribution 2024.2 (with the `greengenes2`, `rescript`, `dada2`, `cutadapt`, `vsearch` plugins), `biom-format`
 * Greengenes2 **2024.09** files: `2024.09.backbone.full-length.fna.qza`, `2024.09.taxonomy.asv.nwk.qza`, `2024.09.phylogeny.id.nwk.qza`
 * R ≥ 4.5 with `tidyverse`, `vegan`, `phyloseq`, `ape`, `ggrepel`
-* Optional: `NCBI_pathogen_species.tsv` (state the date/version of the NCBI Pathogen Detection list used)
+* `NCBI_pathogen_species.tsv`
 
 ## Usage
 
