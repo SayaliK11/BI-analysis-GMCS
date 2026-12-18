@@ -1,0 +1,6 @@
+sample-id	sample_group	sequencing_run	days_since_start
+SAMPLE_HR	HR	Run2	49
+SAMPLE_P0	P0	Run1	0
+SAMPLE_P1	P1	Run1	13
+SAMPLE_P2	P2	Run2	48
+SAMPLE_P3	P3	Run2	61
