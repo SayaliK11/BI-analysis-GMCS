@@ -51,31 +51,6 @@ bash 01_qiime2_pipeline.sh                 # outputs in ./qiime2/ ; add RUN_SILV
 Rscript 02_postqiime_analysis.R config.R   # outputs in ./results/{tables,figures}
 ```
 
-### Metadata columns
-
-| Column | Required | Meaning |
-|---|---|---|
-| `sample-id` | yes | Sample ID (= FASTQ prefix) |
-| `sample_group` | yes | Unique label per sample (e.g. HR, P0, P1, P2, P3) |
-| `days_since_start` | yes | Days since the first patient sample |
-| `sequencing_run` | optional | Enables the within-run vs between-run distance table (batch check) |
-
-Collection dates are deliberately **not** required; use relative days in public metadata.
-
-## Outputs (mapping to manuscript items)
-
-| Output | Content |
-|---|---|
-| `Fig2a_phylum`, `Fig2b_genus`, `Fig2c_genus_heatmap`, `FigS_species_closest_reference`, `Fig2e/2f_*` | Composition |
-| `Fig3a/3b_NCBI_pathogen_species*` | NCBI-listed pathogen species (species-level matches only) |
-| `Fig4_PCoA_four_metrics`, `FigS_distance_to_HR` | Beta diversity (weighted/unweighted UniFrac, Bray–Curtis, Aitchison) |
-| `Fig_alpha_diversity`, `Table2_alpha_diversity` | Chao1, Shannon, Simpson, Pielou (mean of repeated rarefactions) |
-| `FigS_rarefaction_curves`, `FigS_read_tracking`, `Table_read_tracking` | QC |
-| `TableS_pairwise_distances_*` | All pairwise distances, rarefaction stability, within/between-run |
-| `Table_probiotic_type_taxa`, `Table_target_genera_lookup` | Targeted look-ups |
-| `TableS6_GG2_SILVA_family_genus_crosscheck` | Independent classifier check |
-| `sessionInfo.txt`, `qiime2/qiime_info.txt` | Software versions |
-
 ## Notes and limitations
 
 * Rarefaction and sub-sampling are seeded (`seed` in `config.R`) for reproducibility.
